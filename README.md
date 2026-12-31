@@ -22,13 +22,12 @@ Welcome to my GitHub! I'm learning programming, exploring new technologies, and 
 
 ## 📌 My Projects
 
-- [TJ Tasks 2026](https://github.com/ragimishra027-lgtm/TJ-Tasks-2026-Ragini)
-- [TJ Tasks 2026 - Ragini Mishra](https://github.com/ragimishra027-lgtm/TJ-Tasks-2026-RaginiMishra)
+- - [Support Message Classifier](https://github.com/ragimishra027-lgtm/TJ-Tasks-2026-RaginiMishra)
 
 ## 📫 Connect With Me
 
 - [GitHub Profile](https://github.com/ragimishra027-lgtm)
-- [Linkdin Profile](https://www.linkedin.com/in/ragini-mishra-71b990421?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- [Linkedin Profile](https://www.linkedin.com/in/ragini-mishra-71b990421?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
